@@ -13,7 +13,7 @@ from kivy.uix.button import Button
 from kivy.uix.textinput import TextInput
 
 # Set this to your deployed HTTPS server URL.
-SERVER_URL = os.getenv("WIFITALK_SERVER", "https://YOUR-SERVER.onrender.com").rstrip("/")
+SERVER_URL = os.getenv("WIFITALK_SERVER", "https://wifitalk.onrender.com").rstrip("/")
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 ACCOUNT_FILE = os.path.join(App.user_data_dir, "account.json")
 
